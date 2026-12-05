@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "seo-sitemap-broken-link-meta-auditor",
+  "title": "SEO Sitemap, Broken Link & Meta Schema Auditor Pro",
+  "description": "Fast technical SEO & broken-link auditor for SaaS, e-commerce, and programmatic SEO sites. Checks HTTP status codes, canonical tags, title/meta lengths, JSON-LD structured data, and response latency.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
