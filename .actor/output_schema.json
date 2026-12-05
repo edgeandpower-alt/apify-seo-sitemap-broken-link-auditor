@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SEO & Broken Link Audit Output",
+  "description": "Audited page metadata, HTTP status, latency, JSON-LD schema count, and broken outbound links.",
+  "type": "object",
+  "properties": {
+    "auditDataset": {
+      "type": "string",
+      "title": "SEO Audit Dataset Items",
+      "description": "Full structured JSON/CSV report of audited URLs and broken links.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
